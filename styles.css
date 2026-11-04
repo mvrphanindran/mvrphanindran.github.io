@@ -20,6 +20,9 @@ p{margin:0;text-wrap:pretty}
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--wine);border-bottom:1px solid rgba(200,169,106,.35)}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
 .logo{font-family:var(--display);font-size:24px;font-weight:600;color:var(--ivory);text-decoration:none;letter-spacing:.02em}
+.logo{white-space:nowrap}
+.logo i{font-weight:500;color:var(--champagne)}
+@media (max-width:420px){.logo{font-size:20px}}
 .bar nav{display:flex;gap:28px}
 .bar nav a{color:var(--cream);text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
 .bar nav a:hover,.bar nav a[aria-current="page"]{color:var(--champagne)}
